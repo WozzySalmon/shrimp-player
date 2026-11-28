@@ -30,5 +30,5 @@ A shrimp-themed local music player in Rust, for desktop and Android. **The desig
   - **Display:** headless Weston (the `weston-headless` user service). Run the app with `XDG_RUNTIME_DIR=/run/user/0 WAYLAND_DISPLAY=wayland-shrimp`, and screenshot with `weston-screenshooter`, which writes a PNG to the current directory.
   - `sox` is installed for generating and inspecting test audio.
 - **Other test machines:**
-  - lap-boi: real-hardware desktop testing over `ssh root@100.107.46.45`. It has no Rust, so build on think, copy the binary over, and run it as `mrbigg` with `XDG_RUNTIME_DIR=/run/user/1000`.
+  - lap-boi: real-hardware desktop testing over `ssh root@100.107.46.45`. It has Rust installed (or build on think and copy the binary over); run as `mrbigg` with `XDG_RUNTIME_DIR=/run/user/1000`.
   - mrs-s26-ultra: Android testing through wireless adb.
